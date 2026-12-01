@@ -1,4 +1,5 @@
 Regras de negócio
+
 RN01 — Limite de empréstimos: cada leitor poderá manter no máximo 3 empréstimos ativos simultaneamente.
 
 RN02 — Empréstimos de títulos repetidos: um leitor não poderá manter dois empréstimos ativos do mesmo título ao mesmo tempo. Após devolver o livro, poderá realizar um novo empréstimo do mesmo título.
