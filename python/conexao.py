@@ -7,18 +7,18 @@ def conectar():
         conexao = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="SUA_SENHA_AQUI",
-            database="sistema_biblioteca"
+            password="NovaSenha123",
+            database="sistema_biblioteca",
         )
         if conexao.is_connected():
             return conexao
     except Error as erro:
-        print(f"Erro ao conectar ao MySQL: {erro}")
+        print(f"Erro ao conectar ao banco de dados: {erro}")
     return None
 
 
 if __name__ == "__main__":
     conn = conectar()
     if conn:
-        print("Conexão com 'sistema_biblioteca' realizada com sucesso!")
+        print("Conectado ao banco 'sistema_biblioteca' com sucesso!")
         conn.close()
