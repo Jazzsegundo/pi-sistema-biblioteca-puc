@@ -11,9 +11,10 @@ RF04 — Gerenciamento de Livros (CRUD):** O sistema deve permitir cadastrar, co
 RF05 — Gerenciamento de Leitores (CRUD):** O sistema deve permitir cadastrar, consultar, atualizar e excluir leitores cadastrados.
 
 RF06 — Registro de Empréstimo:** O sistema deve registrar o empréstimo de um livro para um leitor, gravando data/hora de retirada e data prevista de devolução, validando:
-  - disponibilidade de pelo menos 1 exemplar no acervo (RN03/RN04);
-  - limite máximo de 3 empréstimos ativos simultâneos por leitor (RN01);
-  - proibição de empréstimo ativo duplicado do mesmo título pelo mesmo leitor (RN02).
+disponibilidade de pelo menos 1 exemplar no acervo (RN03/RN04);
+limite máximo de 3 empréstimos ativos simultâneos por leitor (RN01);
+proibição de empréstimo ativo duplicado do mesmo título pelo mesmo leitor (RN02).
+
 RF07 — Registro de Devolução:** O sistema deve registrar a devolução de um empréstimo ativo, gravando a data e a hora efetiva da devolução e liberando a disponibilidade do exemplar (RN06).
 
 RF08 — Consulta de Disponibilidade e Histórico:** O sistema deve apresentar a quantidade de exemplares totais, emprestados e disponíveis de cada obra, além de consultar o histórico completo de empréstimos e devoluções por leitor ou livro (RN04/RN07).
